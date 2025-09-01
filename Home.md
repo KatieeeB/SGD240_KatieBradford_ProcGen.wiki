@@ -1,2 +1,4 @@
-Welcome to the SGD240_KatieBradford_ProcGen wiki!
+Welcome to the Developer Journal of my Procedural Generation Mining Game!
+
+
 
