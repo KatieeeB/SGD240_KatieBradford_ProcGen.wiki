@@ -13,3 +13,5 @@ Now when the game loads in a random noise grid is generated that the player can 
 
 
 # Week 7
+* Implemented the cellular automata
+<img width="1216" height="815" alt="image" src="https://github.com/user-attachments/assets/cbb43092-e91f-40a1-bd1d-435318eb5208" />
