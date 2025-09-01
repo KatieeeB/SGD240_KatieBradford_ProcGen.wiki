@@ -1,17 +1,24 @@
+Sprint 2: Procedurally generating the caves with cellular automata
+
 # Week 6
-I began working on my second sprint this week which is implementing the cellular automata procedural generation.
-This week I focused on generating a random noise grid.
+This week I focused on generating a random noise grid of walls and empty space.
+
+Random Noise Grid:
+
 <img width="1025" height="852" alt="random noise grid code" src="https://github.com/user-attachments/assets/9c49faa8-e911-4dec-87c4-1bd2d431d0c3" />
-I then added a prefab for the walls and drew the map in using those.
+
+
+I then created a prefab for the walls which are instantiated everywhere there is a wall on the random noise grid.
+
 <img width="833" height="335" alt="image" src="https://github.com/user-attachments/assets/89d2b561-53fc-432b-a242-dc7447273b94" />
+
 
 Now when the game loads in a random noise grid is generated that the player can walk through a little, though there aren't many walkable paths.
 
 <img width="1910" height="751" alt="image" src="https://github.com/user-attachments/assets/e9deb680-67b3-4bbd-bb8e-23f20549c5e8" />
 
 
-
-
 # Week 7
-* Implemented the cellular automata
+This week I actually implemented the cellular automata process to make the random noise grid look more like caves.
+
 <img width="1216" height="815" alt="image" src="https://github.com/user-attachments/assets/cbb43092-e91f-40a1-bd1d-435318eb5208" />
