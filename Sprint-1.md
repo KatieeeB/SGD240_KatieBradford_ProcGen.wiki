@@ -1,4 +1,4 @@
-# Week 5 / Sprint 1 Progress
+# Week 5
 This week I completed my first sprint: Setting up the player movement and character for the project.
 
 * Created some sprites for the player, including a walking and mining animation.
