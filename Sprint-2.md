@@ -22,3 +22,18 @@ Now when the game loads in a random noise grid is generated that the player can 
 This week I actually implemented the cellular automata process to make the random noise grid look more like a cave system.
 
 <img width="1216" height="815" alt="image" src="https://github.com/user-attachments/assets/cbb43092-e91f-40a1-bd1d-435318eb5208" />
+
+
+
+
+
+
+Added a spawn area in the center of the map during the cellular automata process so the player will never spawn in the walls.
+
+<img width="1277" height="617" alt="image" src="https://github.com/user-attachments/assets/b0ee6254-300e-496f-b77e-b2c296334f17" />
+
+
+Added a border to the outside of the map so the player can't just walk off. I also centered the map during the instantiate process.
+
+<img width="942" height="781" alt="image" src="https://github.com/user-attachments/assets/27b01fd8-06e3-4c37-adfe-f39ef0c428d6" />
+
