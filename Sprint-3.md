@@ -1,6 +1,6 @@
 Sprint 3: Procedural Ore Generation and Mining Mechanic
 
-Week 8
+# Week 8
 This week I focused on creating the mining mechanic so that the player can mine through walls and ores (once added).
 
 Used a raycast to find the block the player is facing towards, if it is mineable the block gets destroyed.
