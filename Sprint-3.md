@@ -32,4 +32,4 @@ This week I worked on populating the walls with ore veins. I used a similar proc
 
 
 
-https://gamedevbeginner.com/serialize-field-in-unity/?
+https://gamedevbeginner.com/serialize-field-in-unity/
