@@ -28,3 +28,8 @@ This week I worked on populating the walls with ore veins. I used a similar proc
 
 <img width="1167" height="677" alt="image" src="https://github.com/user-attachments/assets/ffb43364-665a-45d4-bc2c-2f0b7e24b2c8" />
 
+
+
+
+
+https://gamedevbeginner.com/serialize-field-in-unity/?
