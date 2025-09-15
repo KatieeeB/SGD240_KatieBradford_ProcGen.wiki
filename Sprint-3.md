@@ -18,4 +18,12 @@ In the player movement script I created a reference to the mining script and had
 <img width="1192" height="360" alt="image" src="https://github.com/user-attachments/assets/34789d32-9ed3-477f-9a99-149fac3a92aa" />
 
 
+# Week 9
+
+<img width="1074" height="582" alt="Screenshot 2025-09-15 125255" src="https://github.com/user-attachments/assets/ae1cae68-de0c-422c-aa3f-54073717fbbb" />
+
+<img width="458" height="350" alt="image" src="https://github.com/user-attachments/assets/3f9f09f2-4611-4af0-accb-7eb09e310222" />
+
+
+<img width="1167" height="677" alt="image" src="https://github.com/user-attachments/assets/ffb43364-665a-45d4-bc2c-2f0b7e24b2c8" />
 
