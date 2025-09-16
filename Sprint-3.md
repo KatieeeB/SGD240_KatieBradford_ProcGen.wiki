@@ -19,7 +19,7 @@ In the player movement script I created a reference to the mining script and had
 
 
 # Week 9
-This week I worked on populating the walls with ore veins. I used a similar process to the cave generation, however the ores will have a smaller fill percentage and will only appear in the walls. 
+This week I worked on populating the walls with ore veins. I used a similar process to the cave generation, however the ores will have a smaller fill percentage and will only appear in the walls.
 
 <img width="1074" height="582" alt="Screenshot 2025-09-15 125255" src="https://github.com/user-attachments/assets/ae1cae68-de0c-422c-aa3f-54073717fbbb" />
 
@@ -30,6 +30,12 @@ This week I worked on populating the walls with ore veins. I used a similar proc
 
 
 
-
+Added more ores.
 
 https://gamedevbeginner.com/serialize-field-in-unity/
+
+
+After finishing this sprint there are some problems I've found that I want to address:
+1. some veins of ore are too large
+2. there is a large amount of ore veins around the edges of the map, this because of the cellular automata algorithm which adds to the wall count when the tile is on the edge of the map. This works well for the cave systems but not for the ores. I think this raises a problem because players will eventually learn to go to the edges of the maps for more ore and this takes away the fun of a randomly generated map.
+
