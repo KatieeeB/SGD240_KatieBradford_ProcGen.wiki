@@ -37,3 +37,4 @@ Added a border to the outside of the map so the player can't just walk off. I al
 
 <img width="942" height="781" alt="image" src="https://github.com/user-attachments/assets/27b01fd8-06e3-4c37-adfe-f39ef0c428d6" />
 
+I think in a future sprint I want to change how the border looks, maybe adding some more stone before the border because it feels very abrupt at the moment.
