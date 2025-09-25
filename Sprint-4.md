@@ -1,4 +1,4 @@
-This Sprint focuses on completing/fixing things not done in sprint 3.
+This Sprint focuses finishing problems / unfinished aspects from sprint 3.
 
 
 
@@ -34,6 +34,7 @@ Then, I instead changed the cellular automata for the ores so that when it check
 3. outskirts
 Another thing I wanted to fix was the fact that the border feels so abrupt, I decided to implement an "outskirts" which is just a few layers of the cave walls to create a buffer before the player reaches the border.
 
+(outskirtsWidth = 10)
 
 <img width="1098" height="789" alt="Screenshot 2025-09-25 210834" src="https://github.com/user-attachments/assets/e593751b-5eb7-4bcd-9c72-03d30f3d548a" />
 
