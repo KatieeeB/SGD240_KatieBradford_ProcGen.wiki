@@ -21,4 +21,9 @@ I also created a new script for the mining mechanic and implemented the mining a
 I used cinemachine to quickly add a camera that follows the player around.
 
 
+#End of Sprint Review
+I've accomplished everything I needed to for this sprint, finishing a week early.
+
+The next sprint will focus on generating the cave systems with cellular automata.
+
 
