@@ -6,36 +6,49 @@ This week I focused on creating the mining mechanic so that the player can mine 
 Used a raycast to find the block the player is facing towards, if it is mineable the block gets destroyed.
 Had to update the facing direction which I just did through the direction the player walks in.
 
-<img width="1257" height="557" alt="image" src="https://github.com/user-attachments/assets/0e72c0b6-f1a4-4e68-9112-b999b1c6822f" />
-
+![image](https://github.com/user-attachments/assets/0e72c0b6-f1a4-4e68-9112-b999b1c6822f)
 
 I had a problem where the player would just instantly break blocks while the animation was playing and I wanted to create a small delay so they arent instantly broken, also so the player cant swing their pickaxe and walk at the same time. I used a coroutine for this with a mining duration
 
-<img width="752" height="227" alt="image" src="https://github.com/user-attachments/assets/1302e823-949f-4403-8f47-26c4550c85e0" />
+![image](https://github.com/user-attachments/assets/1302e823-949f-4403-8f47-26c4550c85e0)
+
 
 In the player movement script I created a reference to the mining script and had it check if the player was currently mining, if they were then the player could not move.
 
-<img width="1192" height="360" alt="image" src="https://github.com/user-attachments/assets/34789d32-9ed3-477f-9a99-149fac3a92aa" />
+![image](https://github.com/user-attachments/assets/34789d32-9ed3-477f-9a99-149fac3a92aa)
 
 
 # Week 9
-This week I worked on populating the walls with ore veins. I used a similar process to the cave generation, however the ores will have a smaller fill percentage and will only appear in the walls.
+This week I worked on populating the walls with ores.
+I realized quickly that I couldn't just use the "fill" and "empty", that i would need to store more values for the walls and ores. So, I added tileType.
 
-<img width="1074" height="582" alt="Screenshot 2025-09-15 125255" src="https://github.com/user-attachments/assets/ae1cae68-de0c-422c-aa3f-54073717fbbb" />
-
-<img width="458" height="350" alt="image" src="https://github.com/user-attachments/assets/3f9f09f2-4611-4af0-accb-7eb09e310222" />
-
-
-<img width="1167" height="677" alt="image" src="https://github.com/user-attachments/assets/ffb43364-665a-45d4-bc2c-2f0b7e24b2c8" />
+![image](https://github.com/user-attachments/assets/3f9f09f2-4611-4af0-accb-7eb09e310222)
 
 
+It follows a similar process as the cave systems, with random noise and cellular automata, except the ore has a different fill percentage and number of cellular automata steps.
 
-Added more ores.
+Then, I also had to make sure that the ores only spawned in the cave walls. I did this by checking that the grid location was both filled (after cellular automata) and was also a wall. If it was, then it would become an ore.
 
-https://gamedevbeginner.com/serialize-field-in-unity/
+![Image](https://github.com/user-attachments/assets/5a021151-efda-4534-ada0-214dfc9b1522)
 
 
-After finishing this sprint there are some problems I've found that I want to address:
-1. some veins of ore are too large
-2. there is a large amount of ore veins around the edges of the map, this because of the cellular automata algorithm which adds to the wall count when the tile is on the edge of the map. This works well for the cave systems but not for the ores. I think this raises a problem because players will eventually learn to go to the edges of the maps for more ore and this takes away the fun of a randomly generated map.
+![image](https://github.com/user-attachments/assets/ffb43364-665a-45d4-bc2c-2f0b7e24b2c8)
 
+
+
+
+
+# End of Sprint Review
+
+After finishing this two week sprint, I'm not quite happy with everything and there a few things I still want to add / tweak before moving on to implementing seeds:
+
+**Multiple Ores**  
+I didn't get around to adding multiple ores during this sprint, I want to add at least two more variants but have the ability to add more in the future. These would spawn at different rates.
+
+**Edges of the map**  
+I've found that the edges of the map look very unnatural and abrupt so I think adding some extra stone around the edges before the borders would help fix this. 
+
+There is also a large amount of ore veins generating around the edges, this is because of the cellular automata algorithm which adds to the wall count when the tile is on the edge. This works well for generating the caves but not so good for the ores, especially since I don't want the players to be drawn to the borders.
+
+**Large ore veins**  
+I think some of the ore veins are a little too big so I plan to look into a way to possibly limit the size of them.
