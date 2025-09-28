@@ -1,5 +1,3 @@
-Sprint 2: Procedurally generating the caves with cellular automata
-
 # Week 6
 This week I began sprint 2 by coding the generation of a random noise grid.
 
