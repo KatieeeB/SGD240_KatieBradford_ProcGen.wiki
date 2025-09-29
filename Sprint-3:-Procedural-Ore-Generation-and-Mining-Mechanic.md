@@ -1,14 +1,17 @@
+During sprint 3, I created a mining mechanic and began working on populating the walls with ore veins.
+
+
 # Week 8
 
 ### Mining Mechanic
 This week I focused on creating the mining mechanic so that the player can mine through walls and ores (once added).
 
-Used a raycast to find the block the player is facing towards, if it is mineable the block gets destroyed.
+Used a [raycast](https://docs.unity3d.com/6000.2/Documentation/ScriptReference/Physics2D.Raycast.html) to find the block the player is facing towards, if it is mineable the block gets destroyed.
 Had to update the facing direction which I just did through the direction the player walks in.
 
 ![image](https://github.com/user-attachments/assets/0e72c0b6-f1a4-4e68-9112-b999b1c6822f)
 
-I had a problem where the player would just instantly break blocks while the animation was playing and I wanted to create a small delay so they arent instantly broken, also so the player cant swing their pickaxe and walk at the same time. I used a coroutine for this with a mining duration
+I had a problem where the player would just instantly break blocks while the animation was playing and I wanted to create a small delay so they arent instantly broken, also so the player cant swing their pickaxe and walk at the same time. I used a [coroutine](https://docs.unity3d.com/6000.2/Documentation/ScriptReference/Coroutine.html) for this with a mining duration
 
 ![image](https://github.com/user-attachments/assets/1302e823-949f-4403-8f47-26c4550c85e0)
 
