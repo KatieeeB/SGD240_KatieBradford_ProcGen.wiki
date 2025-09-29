@@ -1,5 +1,6 @@
-Welcome to the Developer Journal of my Procedural Generation Mining Game!
+Welcome to the developer journal of my procedural cave generation project!
 
+This journal documents the weekly progress and research undertaken in developing the prototype of my mining game, focusing on the procedural generation of caves and ores.
 
 [Sprint 1](https://github.com/KatieeeB/SGD240_KatieBradford_ProcGen/wiki/Sprint-1:-Setting-up-player-movement-and-camera.)
 
@@ -7,6 +8,6 @@ Welcome to the Developer Journal of my Procedural Generation Mining Game!
 
 [Sprint 3](https://github.com/KatieeeB/SGD240_KatieBradford_ProcGen/wiki/Sprint-3:-Procedural-Ore-Generation-and-Mining-Mechanic)
 
-[Sprint 4](https://github.com/KatieeeB/SGD240_KatieBradford_ProcGen/wiki/Sprint-4)
+[Sprint 4](https://github.com/KatieeeB/SGD240_KatieBradford_ProcGen/wiki/Sprint-4:-Ore-Generation)
 
 
