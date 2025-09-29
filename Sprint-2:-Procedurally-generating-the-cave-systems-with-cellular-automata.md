@@ -1,5 +1,8 @@
-# Week 6
+This sprint focuses on procedurally generating the cave systems using a random noise grid and cellular automata. 
 
+I found Bronson Zgeb's blog on [Procedural Generation with Cellular Automata](https://bronsonzgeb.com/index.php/2022/01/30/procedural-generation-with-cellular-automata) very helpful during this sprint as he breaks down each step of the process.
+
+# Week 6
 
 ### Random Noise Grid
 This week I began sprint 2 with generating a random noise grid.
@@ -9,7 +12,8 @@ This week I began sprint 2 with generating a random noise grid.
 
 ![image](https://github.com/user-attachments/assets/9c49faa8-e911-4dec-87c4-1bd2d431d0c3)
 
-With the random noise grid now created, it still had to be added to the game world. I created a wall prefab, which is just a blue square, and instantiated it in every coordinate marked as "FILL".
+With the random noise grid now created, it still had to be added to the game world. Following a guide on [spawning objects in Unity using Instantiate](https://gamedevbeginner.com/how-to-spawn-an-object-in-unity-using-instantiate/#spawn_prefab) I created a wall prefab, and instantiated it in every coordinate marked as "FILL".
+Since I'm generating a large number of objects, I instantiated them as a child so that they would be nested under a parent object, making the hierarchy a lot easier to work with.
 
 
 ![image](https://github.com/user-attachments/assets/89d2b561-53fc-432b-a242-dc7447273b94)
