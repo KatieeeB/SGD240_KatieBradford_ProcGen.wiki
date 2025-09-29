@@ -56,6 +56,5 @@ Another thing I wanted to fix was the abrupt border, I decided to implement an "
 ![image](https://github.com/user-attachments/assets/26258bf7-4552-4da6-a3e2-1e795e7c8b3c)
 
 
-
-
+### Cleaning up the Script
 
