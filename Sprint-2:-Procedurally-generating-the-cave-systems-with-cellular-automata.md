@@ -50,6 +50,9 @@ Finally, I added a border to the outside of the map, I also centred the map duri
 ![Image](https://github.com/user-attachments/assets/27b01fd8-06e3-4c37-adfe-f39ef0c428d6)
 
 
+![Image](https://github.com/user-attachments/assets/be5ffdba-5ff4-4907-bd29-90fce886ffa8)
+
+
 # End of Sprint Review
 I'm happy with the progress I made in this sprint and I think I'm ready to progress to the next stage where I implement a mining mechanic and generating ores.
 
