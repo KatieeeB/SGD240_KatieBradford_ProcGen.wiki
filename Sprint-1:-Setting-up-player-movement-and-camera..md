@@ -12,6 +12,9 @@ After importing the sprites, I then created the animations in the unity animator
 
 ![Image](https://github.com/user-attachments/assets/367da109-6a23-4bff-88e9-9d3666c1c3ca)
 
+![Image](https://github.com/user-attachments/assets/5302ba30-d016-4ff1-ae35-9c4ac876f69b)
+
+
 ### Player movement
 I created a quick player movement script so that the player can move in all four directions.
 - When the player walks left the sprites are flipped.
