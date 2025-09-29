@@ -57,3 +57,5 @@ There is also a large amount of ore veins generating around the edges, this is b
 
 **Large ore veins**  
 I think some of the ore veins are a little too big so I plan to look into a way to possibly limit the size of them.
+
+The next sprint will focus on fixing these issues.
