@@ -1,4 +1,6 @@
 # Week 8
+
+### Mining Mechanic
 This week I focused on creating the mining mechanic so that the player can mine through walls and ores (once added).
 
 Used a raycast to find the block the player is facing towards, if it is mineable the block gets destroyed.
@@ -17,6 +19,8 @@ In the player movement script I created a reference to the mining script and had
 
 
 # Week 9
+
+### Generating Ores
 This week I worked on populating the walls with ores.
 I realized quickly that I couldn't just use the "fill" and "empty", that i would need to store more values for the walls and ores. So, I added tileType.
 
