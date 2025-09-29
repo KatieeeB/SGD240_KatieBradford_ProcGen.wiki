@@ -1,3 +1,7 @@
+This sprint focuses on setting up the unity project and adding some basic player movement and animations. Game Code Library's [Top Down Tutorial Series](https://www.youtube.com/watch?v=r5TOpRmQh-o&list=PLaaFfzxy_80HtVvBnpK_IjSC8_Y9AOhuP&index=1) came in handy for implementing the player movement, animations and camera.
+
+
+
 # Week 5
 
 ### Sprites and Animations
