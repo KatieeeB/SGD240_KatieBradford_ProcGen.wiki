@@ -1,5 +1,3 @@
-Sprint 3: Procedural Ore Generation and Mining Mechanic
-
 # Week 8
 This week I focused on creating the mining mechanic so that the player can mine through walls and ores (once added).
 
