@@ -1,6 +1,9 @@
-# Week 10
-This Sprint focuses finishing problems / unfinished aspects from sprint 3.
+During this sprint, I will continue working on the ore generation, fixing some of the issues from sprint 3.
+- Adding Multiple Ores
+- Reducing Ores around the edge of the map
+- Making the border less abrupt.
 
+# Week 10
 
 
 ### Adding Multiple Ores.
