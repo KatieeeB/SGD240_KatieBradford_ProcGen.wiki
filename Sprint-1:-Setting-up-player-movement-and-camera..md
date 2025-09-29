@@ -1,29 +1,29 @@
 # Week 5
-This week I set up the unity project and github. I then created some player sprites and animations
 
-### Sprites
-I created some quick sprites for the player, including an idle, walking, and mining animation. I then imported these sprites into the unity project.
+### Sprites and Animations
+I created some pixel art sprites for the players idle, walk, and mining animations.
+![Image](https://github.com/user-attachments/assets/31dfe550-7d67-40d4-a334-6a17a0eed7aa)
 
-### Created animations
-I used a blendtree for the idle and walking animation 
+After importing the sprites, I then created the animations in the unity animator. In the animation controller, I used a blend tree for the idle and walking animations, while for the mining animation I used a bool.
 
 ![Image](https://github.com/user-attachments/assets/367da109-6a23-4bff-88e9-9d3666c1c3ca)
 
 ### Player movement
-Created a quick player movement script, the player can move in all four directions and animations will play when they do.
+I created a quick player movement script so that the player can move in all four directions.
+- When the player walks left the sprites are flipped.
+- To animate the player, I used SetFloat to send the square magnitude of the movement vector to the animator. This updates the blend tree so that whenever the player is moving (float = 1) the walking animation plays, and when the player is standing still (float = 0) the idle animation plays.
 
 ![Image](https://github.com/user-attachments/assets/0271150f-8423-4735-a69d-868749f54871)
 
 ### Mining Animation
-I also created a new script for the mining mechanic and implemented the mining animation which plays when the player presses the left mouse button. I will come back to this in future sprints to create an actual mining mechanic and stop the player from moving while playing it.
+I also created a new script for the mining mechanic and quickly tested that the animation plays when the 'Mine' button is pressed. I plan to revisit this in a future sprint when I implement the mining mechanic.
+![image](https://github.com/user-attachments/assets/bdbfb3c5-8a96-456b-a41f-7acc6b72d4f5)
 
 ### Camera
-I used cinemachine to quickly add a camera that follows the player around.
-
+Finally, I set up a basic camera to follow the player around using cinemachine.
 
 # End of Sprint Review
-I've accomplished everything I needed to for this sprint, finishing a week early.
-
-The next sprint will focus on generating the cave systems with cellular automata.
+I've accomplished everything I set out to for this sprint within the first week, so I will be moving onto the next sprint in week 6.
+With the unity project set up, the next sprint will focus on generating the cave systems using random noise and cellular automata.
 
 
