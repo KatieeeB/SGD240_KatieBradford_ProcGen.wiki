@@ -57,4 +57,19 @@ Another thing I wanted to fix was the abrupt border, I decided to implement an "
 
 
 ### Cleaning up the Script
+As my procedural generation script gets bigger, it has become a little hard to work in it. So, I decided to clean up the script a little.
+First, one clear problem was that I had used two separate CellularAutomata and GetNeighbouringWallCount functions for generating the ores and cave walls. Since it's nearly the same logic, there is no need for this. The main issue was that the neighbouring wall count algorithms changed slightly so that the ores wouldn't spawn in clusters around the edge of the map.
+
+To fix this, I added a bool condition for the out of bounds rule.
+
+![image](https://github.com/user-attachments/assets/b5ee4b33-402f-4b32-b34e-134264bd5a16)
+
+![image](https://github.com/user-attachments/assets/10936adc-de52-416d-8a92-e0f63de72bd0)
+
+![image](https://github.com/user-attachments/assets/8712b5b0-638b-402c-ba6d-1ed417ade180)
+
+I also made the script easier to navigate by adding regions, allowing me to collapse and organize sections of code.
+
+![image](https://github.com/user-attachments/assets/3a22cdd4-6315-4653-bd0d-8d23dae8e07d)
+
 
